@@ -1,48 +1,44 @@
 <?php get_header(); ?>
-    <div class="container">
-        <div class="row">
-            <header class="col-lg-24">
-                <a href="<?php bloginfo('home'); ?>">
-                    <h1>Araz Gholami</h1>
-                    <span>Personal Website</span>
-                </a>
-            </header>
-            <aside class="col-lg-5 col-lg-offset-2 col-md-6 col-sm-8">
-                <ul>
-                    <?php
-                    $topMenu = wp_get_nav_menu_items(get_nav_menu_locations()[top]);
-                    foreach ($topMenu as $item){
-                        if($post->ID==$item->object_id){ $status = " active"; }
-                        else{ $status = ""; }
+<div class="shell layout">
+	<?php get_sidebar(); ?>
+	<main id="main" tabindex="-1">
+		<?php if ( is_archive() ) : ?>
+			<header class="listing">
+				<?php the_archive_title( '<h1>', '</h1>' ); ?>
+				<?php the_archive_description(); ?>
+			</header>
+		<?php elseif ( is_search() ) : ?>
+			<h1 class="listing">
+				<?php
+				/* translators: %s: The visitor's search term. */
+				printf( esc_html__( 'Search results for: %s', 'grayboy' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
+				?>
+			</h1>
+		<?php elseif ( is_home() && ! is_front_page() ) : ?>
+			<h1 class="listing"><?php single_post_title(); ?></h1>
+		<?php endif; ?>
 
-                        echo "<li class=\"$status\"><a href=\"$item->url\">$item->title</a></li>";
-                    }
-                    ?>
-                </ul>
-            </aside>
-            <div class="col-lg-14 col-md-18  col-sm-16">
-                <?php if ( have_posts() ) : ?>
-                    <?php while ( have_posts() ) : the_post(); ?>
-                        <article>
-                            <a href="<?php the_permalink() ?>"><h2><?php the_title(); ?></h2></a>
-                            <?php
+		<?php if ( have_posts() ) : ?>
+			<div class="entries">
+				<?php while ( have_posts() ) : ?>
+					<?php the_post(); ?>
+					<?php get_template_part( 'entry' ); ?>
+					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
+						<?php comments_template(); ?>
+					<?php endif; ?>
+				<?php endwhile; ?>
+			</div>
+			<?php the_posts_pagination(); ?>
+		<?php else : ?>
+			<div class="empty">
+				<?php if ( is_404() ) : ?>
+					<h1><?php esc_html_e( 'Page not found', 'grayboy' ); ?></h1>
+				<?php endif; ?>
+				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'grayboy' ); ?></p>
+				<?php get_search_form(); ?>
+			</div>
+		<?php endif; ?>
+	</main>
 
-                            the_content("Read More...");
-
-                            $link=get_edit_post_link( $id, $context );
-                            if($link){ echo "<a href='$link'>Edit</a>"; }
-                            ?>
-                        </article>
-                    <?php endwhile; ?>
-                    <?php posts_nav_link(' ', 'Next Posts', 'Previous Posts'); ?>
-                <?php else : ?>
-                    <h2>404</h2>
-                    <p>There's nothing here. Try search:</p>
-                    <form class="search" action="<?php bloginfo('home'); ?>">
-                        <input type="text" placeholder="Find..." id="search-input" name="s">
-                    </form>
-                <?php endif; ?>
-            </div>
-        </div>
-    </div>
+</div>
 <?php get_footer(); ?>
