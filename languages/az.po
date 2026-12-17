@@ -1,0 +1,109 @@
+# Translations for grayboy.
+# Distributed under the same license as grayboy.
+msgid ""
+msgstr ""
+"Project-Id-Version: grayboy VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: az\n"
+"Language-Team: az <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr "Araz Gray"
+
+#: comments.php:22
+msgid "Submit Comment"
+msgstr "Şərhi göndər"
+
+#: comments.php:28
+msgid "What do you think about this?"
+msgstr "Bu barədə nə düşünürsünüz?"
+
+#: comments.php:34
+msgid "Your Name"
+msgstr "Adınız"
+
+#: comments.php:40
+msgid "Your Email"
+msgstr "E-poçt ünvanınız"
+
+#: functions.php:13 index.php:10 page.php:10
+msgid "Navigation Menu"
+msgstr "Naviqasiya menyusu"
+
+#: functions.php:14
+msgid "Footer Menu"
+msgstr "Altbilgi menyusu"
+
+#: functions.php:65
+msgid "Sidebar"
+msgstr "Yan panel"
+
+#: functions.php:89
+msgid "Your comment is awaiting moderation"
+msgstr "Şərhiniz təsdiq gözləyir"
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "Mövzu üçün düzgün dil seçin."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "Mövzu ayarları"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "Mövzunun dili"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "WordPress sayt dilini istifadə et"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr ""
+"Saytın ziyarətçilərə görünən interfeysini və yazı istiqamətini dəyişir. İdarəetmə paneli və"
+" məzmununuz dəyişmir."
+
+#: index.php:7 page.php:7
+msgid "Personal Website"
+msgstr "Şəxsi sayt"
+
+#: index.php:24 page.php:23
+msgid "Read More..."
+msgstr "Davamını oxu..."
+
+#: index.php:32 page.php:31
+msgid "Next Posts"
+msgstr "Növbəti yazılar"
+
+#: index.php:32 page.php:31
+msgid "Previous Posts"
+msgstr "Əvvəlki yazılar"
+
+#: index.php:34 page.php:33
+msgid "Nothing found"
+msgstr "Heç nə tapılmadı"
+
+#: index.php:35 page.php:34
+msgid "There's nothing here. Try search:"
+msgstr "Burada heç nə yoxdur. Axtarmağı yoxlayın:"
+
+#: index.php:37 page.php:36
+msgid "Find..."
+msgstr "Tap..."
+
+#: index.php:37 page.php:36
+msgid "Search"
+msgstr "Axtar"

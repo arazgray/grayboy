@@ -20,11 +20,13 @@ Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme*
 
 Assign a menu to **Navigation Menu**. If you want the layout from the original personal site, select a static home page under **Settings → Reading** and enter your introduction there.
 
-Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/grayboy.pot`](languages/grayboy.pot).
+Tested on WordPress 7.2 and PHP 8.5.
+
+**Appearance → Theme Settings → Theme Language** offers English, فارسی, Türkçe, Azerbaijani, and <bdi lang="azb" dir="rtl">آذربایجان تۆرکجه‌سی</bdi>. The setting controls public-facing labels and layout direction, not the dashboard, posts, or custom menu labels. Choose **Use WordPress Site Language** to follow WordPress instead.
 
 ## Demo
 
-On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content.xml) or [فارسی](demo/content-fa.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language**, choose **Your latest posts** under **Settings → Reading**, and assign the imported menu to **Navigation Menu**.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content.xml) or [فارسی](demo/content-fa.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Theme Language**, choose **Your latest posts** under **Settings → Reading**, and assign the imported menu to **Navigation Menu**.
 
 ## WordPress 7.2 changes
 
@@ -38,7 +40,7 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 ### English and Persian
 
 - The navigation rail now sits at the beginning of the layout in each language: left in English and right in Persian, using the same column widths and offsets.
-- Persian headings retain their natural letter spacing. Post titles handle mixed scripts, and the empty-state message follows Site Language.
+- Persian headings retain their natural letter spacing. Post titles handle mixed scripts, and the empty-state message uses the theme language.
 
 ### Screenshots and packaging
 
