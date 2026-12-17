@@ -19,9 +19,10 @@ function grayboy_assets() {
     $dependencies = array();
 
     wp_enqueue_style( 'grayboy', $uri . 'style.css', $dependencies, $version );
+    wp_enqueue_style( 'grayboy-layout', $uri . 'assets/css/layout.css', array( 'grayboy' ), $version );
 
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'grayboy-child', get_stylesheet_uri(), array( 'grayboy' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'grayboy-child', get_stylesheet_uri(), array( 'grayboy-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );

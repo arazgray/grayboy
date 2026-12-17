@@ -1,0 +1,31 @@
+.grayboy-rail ul {
+    list-style: none;
+    padding: 0;
+    text-align: end;
+}
+
+.grayboy-rail a {
+    padding: 5px 25px;
+    text-transform: uppercase;
+}
+
+.grayboy-rail .current-menu-item a { font-weight: bold; }
+html[dir="rtl"] .grayboy-layout > header span { letter-spacing: normal; }
+
+@media (min-width: 768px) {
+    html[dir="rtl"] .grayboy-layout > :is(header, nav, main) { float: right; }
+}
+
+@media (min-width: 1200px) {
+    html[dir="rtl"] .grayboy-layout > .col-lg-offset-2 {
+        margin-left: 0;
+        margin-right: 8.33333333%;
+    }
+}
+
+@media (max-width: 767px) {
+    .grayboy-rail ul { text-align: center; }
+}
+
+.grayboy-layout :is(pre, .wp-block-table) { overflow-x: auto; }
+.grayboy-layout :is(input:not([type="checkbox"]), textarea) { max-inline-size: 100%; }
