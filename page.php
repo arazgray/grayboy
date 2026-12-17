@@ -2,23 +2,17 @@
     <div class="container">
         <div class="row">
             <header class="col-lg-24">
-                <a href="<?php bloginfo('home'); ?>">
-                    <h1>Araz Gholami</h1>
-                    <span>Personal Website</span>
+                <a href="<?php echo esc_url( home_url() ); ?>">
+                    <h1><?php bloginfo( 'name' ); ?></h1>
+                    <span><?php echo esc_html( get_bloginfo( 'description' ) ?: __( 'Personal Website', 'grayboy' ) ); ?></span>
                 </a>
             </header>
             <aside class="col-lg-5 col-lg-offset-2 col-md-6 col-sm-8">
-                <ul>
-                    <?php
-                    $topMenu = wp_get_nav_menu_items(get_nav_menu_locations()[top]);
-                    foreach ($topMenu as $item){
-                        if($post->ID==$item->object_id){ $status = " active"; }
-                        else{ $status = ""; }
-
-                        echo "<li class=\"$status\"><a href=\"$item->url\">$item->title</a></li>";
-                    }
-                    ?>
-                </ul>
+                <?php wp_nav_menu( array(
+                    'theme_location' => 'top',
+                    'container' => false,
+                    'depth' => 1,
+                ) ); ?>
             </aside>
             <div class="col-lg-14 col-md-18  col-sm-16">
                 <?php if ( have_posts() ) : ?>
@@ -26,19 +20,19 @@
                         <article>
                             <?php
 
-                            the_content("Read More...");
+                            the_content( esc_html__( 'Read More...', 'grayboy' ) );
+                            wp_link_pages();
 
-                            $link=get_edit_post_link( $id, $context );
-                            if($link){ echo "<a href='$link'>Edit</a>"; }
+                            edit_post_link();
                             ?>
                         </article>
                     <?php endwhile; ?>
-                    <?php posts_nav_link(' ', 'Next Posts', 'Previous Posts'); ?>
+                    <?php posts_nav_link( ' ', __( 'Next Posts', 'grayboy' ), __( 'Previous Posts', 'grayboy' ) ); ?>
                 <?php else : ?>
                     <h2>404</h2>
                     <p>There's nothing here. Try search:</p>
-                    <form class="search" action="<?php bloginfo('home'); ?>">
-                        <input type="text" placeholder="Find..." id="search-input" name="s">
+                    <form class="search" action="<?php echo esc_url( home_url() ); ?>">
+                        <input type="text" placeholder="<?php esc_attr_e( 'Find...', 'grayboy' ); ?>" aria-label="<?php esc_attr_e( 'Search', 'grayboy' ); ?>" id="search-input" name="s">
                     </form>
                 <?php endif; ?>
             </div>

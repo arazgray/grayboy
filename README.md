@@ -1,25 +1,29 @@
 # Grayboy
-A Free, Open-Source &amp; Minimal Wordpress Theme
 
-![Screenshot](screenshot.png)
+The original gray background, large uppercase masthead, and red navigation rail.
 
-## How to Download
-Checkout releases page https://github.com/arazgholami/grayboy/releases
+![Original Grayboy screenshot](screenshot.png)
 
-## Contribution
-Any contribution are welcome.
+[See the restored theme running on WordPress 7.2](docs/restored.png)
 
-## Author
-Araz Gholami  
-<https://arazgholami.com>
+## Install
 
-## License
-Grayboy is licensed under The MIT License. Which means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the final products. But you always need to state that Araz Gholami is the original author of this theme.
+Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme**. When upgrading, keep the `grayboy` directory name so WordPress retains the theme’s saved settings.
 
-## Contact
-Araz Gholami contact@arazgholami.com 
+Assign a menu to **Navigation Menu**. If you want the layout from the original personal site, select a static home page under **Settings → Reading** and enter your introduction there.
 
-## Changelogs
-### v1.0
-- Minimal, Moden and Responsive Layout
-- Minimum size & minimum HTTP request
+Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/grayboy.pot`](languages/grayboy.pot).
+
+## Demo
+
+Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+
+## Notes
+
+The `top` and `bottom` menu location IDs, `sidebar` widget area, and `[lastupdate]` shortcode remain registered. The stylesheet keeps its original GPL notice.
+
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
+
+## More themes by Araz Gray
+
+[Rebellion](https://github.com/arazgray/rebellion) · [Nihil](https://github.com/arazgray/nihil) · [Tips](https://github.com/arazgray/tips) · [Lightboard](https://github.com/arazgray/lightboard) · [DoNext](https://github.com/arazgray/donext) · [Notepad](https://github.com/arazgray/notepad) · [ClassicWeb](https://github.com/arazgray/classicweb)

@@ -1,0 +1,98 @@
+# Copyright (C) 2026 Araz Gray
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T04:25:15+00:00\n"
+"Project-Id-Version: Grayboy 2.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/grayboy\n"
+"X-Domain: grayboy\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Grayboy"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/arazgray/grayboy"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "The original Grayboy classic WordPress theme."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://arazgray.com/"
+msgstr ""
+
+#: comments.php:22
+msgid "Submit Comment"
+msgstr ""
+
+#: comments.php:28
+msgid "What do you think about this?"
+msgstr ""
+
+#: comments.php:34
+msgid "Your Name"
+msgstr ""
+
+#: comments.php:40
+msgid "Your Email"
+msgstr ""
+
+#: functions.php:10
+msgid "Navigation Menu"
+msgstr ""
+
+#: functions.php:11
+msgid "Footer Menu"
+msgstr ""
+
+#: functions.php:61
+msgid "Sidebar"
+msgstr ""
+
+#: index.php:7
+#: page.php:7
+msgid "Personal Website"
+msgstr ""
+
+#: index.php:24
+#: page.php:23
+msgid "Read More..."
+msgstr ""
+
+#: index.php:32
+#: page.php:30
+msgid "Next Posts"
+msgstr ""
+
+#: index.php:32
+#: page.php:30
+msgid "Previous Posts"
+msgstr ""
+
+#: index.php:37
+#: page.php:35
+msgid "Find..."
+msgstr ""
+
+#: index.php:37
+#: page.php:35
+msgid "Search"
+msgstr ""
