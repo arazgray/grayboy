@@ -28,12 +28,24 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
+### Compatibility and original design
+
 - Restored the uppercase masthead, red navigation rail, and original fonts.
 - Kept the `top` and `bottom` menu locations, the `sidebar` widget area, and the `[lastupdate]` shortcode.
 - Updated gallery thumbnails to use WordPress attachment functions while keeping the original gallery markup.
-- Added WordPress document titles, asset and footer hooks, and threaded comments.
+- Added WordPress document titles, versioned assets, feed and site icon support, and native threaded comments. Descriptions use the site tagline or current content when another SEO plugin is not handling them.
 
-[Restoration PR #2](https://github.com/arazgray/grayboy/pull/2)
+### English and Persian
+
+- The navigation rail now sits at the beginning of the layout in each language: left in English and right in Persian, using the same column widths and offsets.
+- Persian headings retain their natural letter spacing. Post titles handle mixed scripts, and the empty-state message follows Site Language.
+
+### Screenshots and packaging
+
+- Verified WordPress 7.2 and PHP 8.5 with both demos. The current captures are shown above, with the original screenshot preserved separately.
+- Added the author details, version, and requirements to `style.css`. The ZIP keeps the `grayboy/` directory so upgrades retain the saved settings.
+
+[Restoration #2](https://github.com/arazgray/grayboy/pull/2) · [Bilingual demos #3](https://github.com/arazgray/grayboy/pull/3)
 
 ## Notes
 
