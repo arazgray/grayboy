@@ -2,9 +2,9 @@
 
 The original gray background, large uppercase masthead, and red navigation rail.
 
-![Original Grayboy screenshot](screenshot.png)
+![Grayboy running on WordPress 7.2](docs/restored.png)
 
-[See the restored theme running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.png)
 
 ## Install
 
