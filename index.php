@@ -1,44 +1,43 @@
 <?php get_header(); ?>
-<div class="shell layout">
-	<?php get_sidebar(); ?>
-	<main id="main" tabindex="-1">
-		<?php if ( is_archive() ) : ?>
-			<header class="listing">
-				<?php the_archive_title( '<h1>', '</h1>' ); ?>
-				<?php the_archive_description(); ?>
-			</header>
-		<?php elseif ( is_search() ) : ?>
-			<h1 class="listing">
-				<?php
-				/* translators: %s: The visitor's search term. */
-				printf( esc_html__( 'Search results for: %s', 'grayboy' ), '<bdi>' . esc_html( get_search_query( false ) ) . '</bdi>' );
-				?>
-			</h1>
-		<?php elseif ( is_home() && ! is_front_page() ) : ?>
-			<h1 class="listing"><?php single_post_title(); ?></h1>
-		<?php endif; ?>
+    <div class="container">
+        <div class="row">
+            <header class="col-lg-24">
+                <a href="<?php echo esc_url( home_url() ); ?>">
+                    <h1><?php bloginfo( 'name' ); ?></h1>
+                    <span><?php echo esc_html( get_bloginfo( 'description' ) ?: __( 'Personal Website', 'grayboy' ) ); ?></span>
+                </a>
+            </header>
+            <aside class="col-lg-5 col-lg-offset-2 col-md-6 col-sm-8">
+                <?php wp_nav_menu( array(
+                    'theme_location' => 'top',
+                    'container' => false,
+                    'depth' => 1,
+                ) ); ?>
+            </aside>
+            <div class="col-lg-14 col-md-18  col-sm-16">
+                <?php if ( have_posts() ) : ?>
+                    <?php while ( have_posts() ) : the_post(); ?>
+                        <article>
+                            <a href="<?php the_permalink() ?>"><h2><?php the_title(); ?></h2></a>
+                            <?php
 
-		<?php if ( have_posts() ) : ?>
-			<div class="entries">
-				<?php while ( have_posts() ) : ?>
-					<?php the_post(); ?>
-					<?php get_template_part( 'entry' ); ?>
-					<?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) : ?>
-						<?php comments_template(); ?>
-					<?php endif; ?>
-				<?php endwhile; ?>
-			</div>
-			<?php the_posts_pagination(); ?>
-		<?php else : ?>
-			<div class="empty">
-				<?php if ( is_404() ) : ?>
-					<h1><?php esc_html_e( 'Page not found', 'grayboy' ); ?></h1>
-				<?php endif; ?>
-				<p><?php esc_html_e( 'Nothing found. Try searching for something else.', 'grayboy' ); ?></p>
-				<?php get_search_form(); ?>
-			</div>
-		<?php endif; ?>
-	</main>
+                            the_content( esc_html__( 'Read More...', 'grayboy' ) );
+                            wp_link_pages();
 
-</div>
+                            edit_post_link();
+                            ?>
+                        </article>
+                        <?php if ( is_singular() && ( comments_open() || get_comments_number() ) ) comments_template(); ?>
+                    <?php endwhile; ?>
+                    <?php posts_nav_link( ' ', __( 'Next Posts', 'grayboy' ), __( 'Previous Posts', 'grayboy' ) ); ?>
+                <?php else : ?>
+                    <h2>404</h2>
+                    <p>There's nothing here. Try search:</p>
+                    <form class="search" action="<?php echo esc_url( home_url() ); ?>">
+                        <input type="text" placeholder="<?php esc_attr_e( 'Find...', 'grayboy' ); ?>" aria-label="<?php esc_attr_e( 'Search', 'grayboy' ); ?>" id="search-input" name="s">
+                    </form>
+                <?php endif; ?>
+            </div>
+        </div>
+    </div>
 <?php get_footer(); ?>

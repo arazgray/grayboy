@@ -1,5 +1,5 @@
 # Copyright (C) 2026 Araz Gray
-# This file is distributed under the MIT.
+# This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-16T21:40:15+00:00\n"
-"Project-Id-Version: Grayboy 2.0.0\n"
+"POT-Creation-Date: 2026-12-17T04:25:15+00:00\n"
+"Project-Id-Version: Grayboy 2.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/grayboy\n"
 "X-Domain: grayboy\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css:7
-msgid "A typographic personal site with a gray background, red links, and a narrow navigation rail."
+msgid "The original Grayboy classic WordPress theme."
 msgstr ""
 
 #. Author of the theme
@@ -39,54 +39,60 @@ msgstr ""
 msgid "https://arazgray.com/"
 msgstr ""
 
-#: comments.php:12
-#: comments.php:14
-msgid "Comments"
-msgstr "دیدگاه‌ها"
+#: comments.php:22
+msgid "Submit Comment"
+msgstr "ارسال دیدگاه"
 
-#: entry.php:11
-msgid "Untitled"
-msgstr "بدون عنوان"
+#: comments.php:28
+msgid "What do you think about this?"
+msgstr "نظر شما دربارهٔ این نوشته چیست؟"
 
-#: entry.php:35
-msgid "Continue reading"
-msgstr "ادامهٔ مطلب"
+#: comments.php:34
+msgid "Your Name"
+msgstr "نام شما"
 
-#: footer.php:5
-msgid "RSS feed"
-msgstr "خوراک RSS"
+#: comments.php:40
+msgid "Your Email"
+msgstr "ایمیل شما"
 
-#: functions.php:24
-#: sidebar.php:2
-msgid "Primary navigation"
-msgstr "فهرست اصلی"
+#: functions.php:10
+msgid "Navigation Menu"
+msgstr "فهرست پیمایش"
 
-#: functions.php:25
-msgid "Legacy navigation"
-msgstr "فهرست نسخهٔ پیشین"
+#: functions.php:11
+msgid "Footer Menu"
+msgstr "فهرست پابرگ"
 
-#: functions.php:73
+#: functions.php:61
 msgid "Sidebar"
 msgstr "نوار کناری"
 
-#: header.php:10
-msgid "Skip to content"
-msgstr "رفتن به محتوا"
+#: index.php:7
+#: page.php:7
+msgid "Personal Website"
+msgstr "وب‌سایت شخصی"
 
-#. translators: %s: The visitor's search term.
-#: index.php:14
-#, php-format
-msgid "Search results for: %s"
-msgstr "نتایج جست‌وجوی: %s"
+#: index.php:24
+#: page.php:23
+msgid "Read More..."
+msgstr "ادامه مطلب"
 
-#: index.php:35
-msgid "Page not found"
-msgstr "صفحه پیدا نشد"
+#: index.php:32
+#: page.php:30
+msgid "Next Posts"
+msgstr "نوشته‌های بعدی"
+
+#: index.php:32
+#: page.php:30
+msgid "Previous Posts"
+msgstr "نوشته‌های پیشین"
 
 #: index.php:37
-msgid "Nothing found. Try searching for something else."
-msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."
+#: page.php:35
+msgid "Find..."
+msgstr "جستجو"
 
-#: sidebar.php:4
-msgid "Home"
-msgstr "خانه"
+#: index.php:37
+#: page.php:35
+msgid "Search"
+msgstr "جست‌وجو"
